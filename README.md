@@ -22,7 +22,7 @@ EquationSync mixes quick math challenges with rhythm-game style inputs. Solve eq
 - **3 difficulty levels** — Easy, Normal, and Hard
 - **Rhythm controls** — play using D, F, J, and K
 - **Score & combos** — keep your streak going
-- **Sound effects & music**
+- **Sound effects & music.**
 
 ## How to play
 
